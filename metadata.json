@@ -1,0 +1,6 @@
+{
+  "name": "Patient Care Portal & AI Concierge",
+  "description": "Comprehensive healthcare companion featuring vitals & fitness tracking, patient health questionnaires with immediate advice, interactive nearby pharmacy locator using GPS, and a 24/7 AI Health Concierge.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
